@@ -1,0 +1,27 @@
+------------------------------------------------------------
+Problema:
+
+Usuario quiere saber el area de un circulo teniendl el radio de este 
+
+------------------------------------------------------------
+
+Algoritmo:
+1- Solicitar al usuario que ingrese el radio del circulo
+2- Calcular el area del circulo utilizando la formula area = pi * radio^2.
+3- Mostrar el area del circulo calculada al usuario
+
+------------------------------------------------------------
+
+Pseudocodigo: 
+
+Inicio:
+    # Paso 1: Solicitar al usuario que ingrese el radio del circulo
+    Mostrar mensaje: "Por favor, ingrese el radio del circulo: "
+    Leer el dato ingresado y asignarlo a variable radio de tipo flotante
+    # Paso 2: Calcular el area del circulo utilizando la formula area = pi * radio^2
+    Definir y asignar a la variable area, el resultado de = pi * radio^2
+    # Paso 3: Mostrar el area del circulo calculada al usuario
+    Mostrar mensaje: "El area del circulo con radio ", radio , "es:", area
+FIN
+
+Diagrama de Flujos en Miro 
